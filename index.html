@@ -391,6 +391,76 @@
   .cta-phone{margin-top:26px; font-size:13px; color:var(--text-dimmer); letter-spacing:.04em;}
   .cta-phone a{color:var(--green-soft); font-weight:600;}
 
+  /* ---------- quote (merged from the standalone quote page) ---------- */
+  .quote-grid{display:grid; grid-template-columns:1.3fr 1fr; gap:50px;}
+  .quote-form-panel{
+    background:var(--surface); border:1px solid var(--border); border-radius:24px; padding:44px;
+  }
+  .form-row{display:grid; grid-template-columns:1fr 1fr; gap:20px; margin-bottom:20px;}
+  .field{display:flex; flex-direction:column; gap:8px; margin-bottom:20px;}
+  .field label{font-size:12.5px; letter-spacing:.04em; color:var(--text-dim); font-weight:500;}
+  .field input, .field select, .field textarea{
+    background:rgba(255,255,255,0.03); border:1px solid var(--border-strong); border-radius:12px;
+    padding:13px 16px; color:var(--text); font-family:var(--sans); font-size:14.5px;
+    transition:border-color .3s ease, background .3s ease; width:100%;
+  }
+  .field input::placeholder, .field textarea::placeholder{color:var(--text-dimmer);}
+  .field input:focus, .field select:focus, .field textarea:focus{
+    outline:none; border-color:var(--green); background:rgba(124,179,66,0.06);
+  }
+  .field textarea{resize:vertical; min-height:120px;}
+  .field select{appearance:none; -webkit-appearance:none;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%239a9a92' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat:no-repeat; background-position:right 14px center; background-size:16px; padding-right:40px;
+  }
+  .field select option{background:#111310; color:var(--text);}
+
+  .radio-row{display:flex; gap:22px; flex-wrap:wrap;}
+  .radio-opt{display:flex; align-items:center; gap:8px; font-size:13.5px; color:var(--text-dim); cursor:pointer;}
+  .radio-opt input{accent-color:var(--green); width:15px; height:15px; cursor:pointer;}
+
+  .form-submit{margin-top:8px; width:100%; padding:15px 26px; font-size:14px;}
+  .form-note{margin-top:16px; font-size:12px; color:var(--text-dimmer); text-align:center; line-height:1.6;}
+
+  .form-success{display:none; text-align:center; padding:50px 20px;}
+  .form-success.show{display:block;}
+  .form-success .check{
+    width:56px; height:56px; border-radius:50%; margin:0 auto 20px; display:flex; align-items:center; justify-content:center;
+    background:rgba(124,179,66,0.12); border:1px solid var(--green); color:var(--green-soft);
+  }
+  .form-success h3{font-family:var(--serif); font-size:22px; margin-bottom:10px;}
+  .form-success p{color:var(--text-dim); font-size:14.5px; max-width:42ch; margin:0 auto; line-height:1.7;}
+
+  /* right column is the sticky grid item directly — default (stretch) align-items on
+     .quote-grid lets its cell match the taller form column, same mechanism as .process-col-right */
+  .trust-panel{
+    position:sticky; top:110px; display:flex; flex-direction:column; gap:20px; align-self:start;
+  }
+  .trust-card{background:var(--black-alt); border:1px solid var(--border); border-radius:20px; padding:30px;}
+  .trust-card h4{
+    font-family:var(--serif); font-size:16px; font-weight:500; margin-bottom:16px;
+    display:flex; align-items:center; gap:10px;
+  }
+  .trust-card h4 svg{width:17px; height:17px; color:var(--green-soft);}
+  .trust-stats{display:grid; grid-template-columns:1fr 1fr; gap:16px;}
+  .trust-stat .num{font-family:var(--serif); font-size:26px; font-weight:500; color:var(--text);}
+  .trust-stat .label{font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--text-dimmer); margin-top:4px;}
+  .trust-contact-row{display:flex; align-items:center; gap:12px; padding:12px 0; border-top:1px solid var(--border);}
+  .trust-contact-row:first-of-type{border-top:none; padding-top:0;}
+  .trust-contact-row .ic{
+    width:36px; height:36px; border-radius:10px; background:var(--surface); border:1px solid var(--border);
+    display:flex; align-items:center; justify-content:center; color:var(--green-soft); flex-shrink:0;
+  }
+  .trust-contact-row .ic svg{width:16px; height:16px;}
+  .trust-contact-row .txt a{font-size:13.5px; font-weight:600; color:var(--text); transition:color .25s ease;}
+  .trust-contact-row .txt a:hover{color:var(--green-soft);}
+  .trust-contact-row .txt .sub{font-size:11.5px; color:var(--text-dimmer); margin-top:2px;}
+  .trust-photo{border-radius:16px; overflow:hidden; aspect-ratio:16/10; border:1px solid var(--border);}
+  .trust-photo img{width:100%; height:100%; object-fit:cover;}
+  .trust-quote{font-family:var(--serif); font-style:italic; font-size:14.5px; color:var(--text-dim); line-height:1.7;}
+  .trust-quote .stars{color:var(--gold); font-size:13px; margin-bottom:10px;}
+  .trust-quote .who{margin-top:12px; font-size:12px; color:var(--text-dimmer); font-style:normal;}
+
   /* ---------- footer ---------- */
   footer{padding:80px 0 34px; border-top:1px solid var(--border); margin-top:60px;}
   .footer-grid{
@@ -424,6 +494,8 @@
     .footer-grid{grid-template-columns:1fr 1fr; row-gap:40px;}
     .gallery-grid{grid-template-columns:repeat(2,1fr);}
     .g-item.wide{grid-column:span 1;}
+    .quote-grid{grid-template-columns:1fr;}
+    .trust-panel{position:static;}
 
     .process-split-inner{grid-template-columns:1fr; gap:0;}
     .process-col-right{display:none;}
@@ -448,6 +520,8 @@
     .cursor-glow{display:none;}
     .section-pad{padding:90px 0;}
     .hero-logo-icon{width:52px; height:52px;}
+    .quote-form-panel{padding:28px;}
+    .form-row{grid-template-columns:1fr;}
   }
 </style>
 </head>
@@ -476,7 +550,7 @@
       </ul>
       <div class="nav-cta">
         <a href="tel:+19362036044" class="btn btn-ghost btn-small">(936) 203-6044</a>
-        <a href="quote.html" class="btn btn-primary btn-small">Free Estimate</a>
+        <a href="#quote" class="btn btn-primary btn-small">Free Estimate</a>
         <div class="nav-toggle" id="navToggle"><span></span><span></span><span></span></div>
       </div>
     </nav>
@@ -498,7 +572,7 @@
     <h1>Landscaping Conroe<br><em>homeowners trust.</em></h1>
     <p class="sub">Lawn care, irrigation, drainage, hardscapes and full landscape design — for homeowners in Conroe, The Woodlands, Spring and the surrounding communities. Family-owned and trusted for over 20 years.</p>
     <div class="hero-ctas">
-      <a href="quote.html" class="btn btn-primary">Request a Free Estimate</a>
+      <a href="#quote" class="btn btn-primary">Request a Free Estimate</a>
       <a href="#gallery" class="btn btn-ghost">View Our Work</a>
     </div>
     <div class="hero-note">★★★★★ 5.0 Rating &nbsp;·&nbsp; 60+ Google Reviews &nbsp;·&nbsp; Family-Owned 20+ Years &nbsp;·&nbsp; Licensed &amp; Insured</div>
@@ -543,7 +617,7 @@
         <h3>Lawn Care &amp; Maintenance</h3>
         <p class="desc">Weekly, bi-weekly or monthly mowing and edging programs that keep your yard looking sharp year-round.</p>
         <ul class="addons"><li>Weekly / bi-weekly / monthly plans</li><li>Fertilization &amp; weed control</li><li>Priority scheduling for repairs</li></ul>
-        <a href="quote.html" class="s-link">Get a Quote →</a>
+        <a href="#quote" class="s-link">Get a Quote →</a>
       </div>
 
       <div class="service-card reveal">
@@ -551,7 +625,7 @@
         <h3>Irrigation Systems</h3>
         <p class="desc">New sprinkler installations, zone repairs and smart controllers so every corner of your yard gets watered properly.</p>
         <ul class="addons"><li>New system installation</li><li>Sprinkler head &amp; zone repair</li><li>Wi-Fi / smart controllers</li></ul>
-        <a href="quote.html" class="s-link">Get a Quote →</a>
+        <a href="#quote" class="s-link">Get a Quote →</a>
       </div>
 
       <div class="service-card reveal">
@@ -559,7 +633,7 @@
         <h3>Sod &amp; Turf Installation</h3>
         <p class="desc">Full yard re-sod with proper grading and soil prep for a lawn that establishes fast and stays healthy.</p>
         <ul class="addons"><li>Full yard re-sod</li><li>Laser grading &amp; soil prep</li><li>Post-install establishment care</li></ul>
-        <a href="quote.html" class="s-link">Get a Quote →</a>
+        <a href="#quote" class="s-link">Get a Quote →</a>
       </div>
 
       <div class="service-card reveal">
@@ -567,7 +641,7 @@
         <h3>Yard Drainage &amp; French Drains</h3>
         <p class="desc">Standing water and soggy beds fixed at the source — grading corrections, French drains and downspout tie-ins.</p>
         <ul class="addons"><li>French drain installation</li><li>Grading &amp; re-sloping</li><li>Standing water solutions</li></ul>
-        <a href="quote.html" class="s-link">Get a Quote →</a>
+        <a href="#quote" class="s-link">Get a Quote →</a>
       </div>
 
       <div class="service-card reveal">
@@ -575,7 +649,7 @@
         <h3>Stone &amp; Paver Hardscaping</h3>
         <p class="desc">Flagstone patios, paver walkways and river rock beds built to handle years of daily use.</p>
         <ul class="addons"><li>Paver &amp; flagstone patios</li><li>Walkways &amp; paths</li><li>River rock drainage beds</li></ul>
-        <a href="quote.html" class="s-link">Get a Quote →</a>
+        <a href="#quote" class="s-link">Get a Quote →</a>
       </div>
 
       <div class="service-card reveal">
@@ -583,7 +657,7 @@
         <h3>Retaining Walls</h3>
         <p class="desc">Engineered segmental and natural stone walls that solve grading problems and become a design feature.</p>
         <ul class="addons"><li>Segmental block walls</li><li>Natural stone walls</li><li>Terraced planting beds</li></ul>
-        <a href="quote.html" class="s-link">Get a Quote →</a>
+        <a href="#quote" class="s-link">Get a Quote →</a>
       </div>
 
       <div class="service-card reveal">
@@ -591,7 +665,7 @@
         <h3>Garden Design &amp; Planting Beds</h3>
         <p class="desc">Custom-shaped beds, fresh mulch and seasonal color that turn a plain yard into a finished landscape.</p>
         <ul class="addons"><li>Custom bed design &amp; shaping</li><li>Mulch &amp; bed refresh</li><li>Seasonal color rotation</li></ul>
-        <a href="quote.html" class="s-link">Get a Quote →</a>
+        <a href="#quote" class="s-link">Get a Quote →</a>
       </div>
 
       <div class="service-card reveal">
@@ -599,7 +673,7 @@
         <h3>Tree &amp; Shrub Care</h3>
         <p class="desc">Planting, removal and trimming, with species selections chosen for Texas heat and deer resistance.</p>
         <ul class="addons"><li>Tree &amp; shrub planting</li><li>Removal &amp; hauling</li><li>Pruning &amp; shaping</li></ul>
-        <a href="quote.html" class="s-link">Get a Quote →</a>
+        <a href="#quote" class="s-link">Get a Quote →</a>
       </div>
 
       <div class="service-card reveal">
@@ -607,7 +681,7 @@
         <h3>Landscape Lighting</h3>
         <p class="desc">Low-voltage lighting installs and rewires that make your home's architecture and beds pop after dark.</p>
         <ul class="addons"><li>Low-voltage fixture install</li><li>Rewiring &amp; upgrades</li><li>Path &amp; accent lighting</li></ul>
-        <a href="quote.html" class="s-link">Get a Quote →</a>
+        <a href="#quote" class="s-link">Get a Quote →</a>
       </div>
 
     </div>
@@ -794,10 +868,129 @@
       <h2>Ready to build something that lasts?</h2>
       <p>Tell us about your property and we'll schedule a free on-site estimate — no pressure, no obligation.</p>
       <div class="cta-actions">
-        <a href="quote.html" class="btn btn-primary">Request a Free Estimate</a>
+        <a href="#quote" class="btn btn-primary">Request a Free Estimate</a>
         <a href="https://www.google.com/maps/search/?api=1&query=11756+Magnolia+Bend+Dr+Conroe+TX+77302" target="_blank" rel="noopener" class="btn btn-ghost">Get Directions</a>
       </div>
       <div class="cta-phone">Or call us directly at <a href="tel:+19362036044">(936) 203-6044</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="section-pad" id="quote" style="padding-top:0;">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="tag">Free, No-Obligation Estimate</span>
+      <h2>Let's talk about your yard</h2>
+      <p>Tell us a little about your property and what you're looking to do. We'll follow up to schedule a free on-site walkthrough — usually within a day or two.</p>
+    </div>
+
+    <div class="quote-grid">
+
+      <div class="quote-form-panel reveal">
+        <form id="quoteForm">
+          <div class="form-row">
+            <div class="field">
+              <label for="qName">Full Name *</label>
+              <input type="text" id="qName" name="name" placeholder="Jane Smith" required>
+            </div>
+            <div class="field">
+              <label for="qPhone">Phone Number *</label>
+              <input type="tel" id="qPhone" name="phone" placeholder="(936) 555-0123" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="qEmail">Email Address</label>
+              <input type="email" id="qEmail" name="email" placeholder="jane@email.com">
+            </div>
+            <div class="field">
+              <label for="qService">Service Interested In *</label>
+              <select id="qService" name="service" required>
+                <option value="" disabled selected>Select a service</option>
+                <option>Lawn Care &amp; Maintenance</option>
+                <option>Irrigation Systems</option>
+                <option>Sod &amp; Turf Installation</option>
+                <option>Yard Drainage &amp; French Drains</option>
+                <option>Stone &amp; Paver Hardscaping</option>
+                <option>Retaining Walls</option>
+                <option>Garden Design &amp; Planting Beds</option>
+                <option>Tree &amp; Shrub Care</option>
+                <option>Landscape Lighting</option>
+                <option>Not Sure / General Inquiry</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="qAddress">Property Address *</label>
+            <input type="text" id="qAddress" name="address" placeholder="Street address, city, TX" required>
+          </div>
+
+          <div class="field">
+            <label>Preferred Contact Method</label>
+            <div class="radio-row">
+              <label class="radio-opt"><input type="radio" name="contactMethod" value="Phone Call" checked> Phone Call</label>
+              <label class="radio-opt"><input type="radio" name="contactMethod" value="Text"> Text</label>
+              <label class="radio-opt"><input type="radio" name="contactMethod" value="Email"> Email</label>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="qDetails">Tell Us About Your Project</label>
+            <textarea id="qDetails" name="details" placeholder="Size of the yard, what you'd like done, timeline, anything else that's helpful..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary form-submit">Send Free Estimate Request</button>
+          <p class="form-note">Prefer to skip the form? Call or text us directly at <a href="tel:+19362036044" style="color:var(--green-soft); font-weight:600;">(936) 203-6044</a>.</p>
+        </form>
+
+        <div class="form-success" id="formSuccess">
+          <div class="check">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg>
+          </div>
+          <h3>Your email app should be opening now</h3>
+          <p>We've pre-filled a message with your details — just hit send. If nothing opened, call or text us directly at <a href="tel:+19362036044" style="color:var(--green-soft); font-weight:600;">(936) 203-6044</a> and we'll take it from there.</p>
+        </div>
+      </div>
+
+      <div class="trust-panel reveal">
+
+        <div class="trust-photo">
+          <img src="images/travertine-pool-patio-backyard.jpg" alt="Travertine pool patio built by Heirloom Outdoor Services">
+        </div>
+
+        <div class="trust-card">
+          <h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z"/></svg>Why homeowners choose us</h4>
+          <div class="trust-stats">
+            <div class="trust-stat"><div class="num">20+</div><div class="label">Years Local</div></div>
+            <div class="trust-stat"><div class="num">60+</div><div class="label">5★ Reviews</div></div>
+            <div class="trust-stat"><div class="num">5.0</div><div class="label">Avg Rating</div></div>
+            <div class="trust-stat"><div class="num">100%</div><div class="label">Licensed</div></div>
+          </div>
+        </div>
+
+        <div class="trust-card">
+          <h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Talk to us directly</h4>
+          <div class="trust-contact-row">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+            <div class="txt"><a href="tel:+19362036044">(936) 203-6044</a><div class="sub">Call or text anytime</div></div>
+          </div>
+          <div class="trust-contact-row">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <div class="txt"><a href="https://www.google.com/maps/search/?api=1&query=11756+Magnolia+Bend+Dr+Conroe+TX+77302" target="_blank" rel="noopener">11756 Magnolia Bend Dr</a><div class="sub">Conroe, TX 77302</div></div>
+          </div>
+        </div>
+
+        <div class="trust-card">
+          <div class="trust-quote">
+            <div class="stars">★★★★★</div>
+            "We've used Domingo and Alex Villarreal's lawn service for about 15 years now. They are, clearly, the most dependable company you could hire."
+            <div class="who">— Kathy Barbieri, Google Review</div>
+          </div>
+        </div>
+
+      </div>
     </div>
   </div>
 </section>
@@ -833,6 +1026,7 @@
           <li><a href="#gallery">Gallery</a></li>
           <li><a href="#reviews">Reviews</a></li>
           <li><a href="#contact">Contact</a></li>
+          <li><a href="#quote">Free Estimate</a></li>
         </ul>
       </div>
       <div class="footer-col">
@@ -1008,6 +1202,44 @@ if (window.gsap && window.ScrollTrigger) {
   });
 
   setActiveChapter(0);
+}
+
+/* ---------- quote form: opens a pre-filled email (static site, no backend) ----------
+   TODO: replace QUOTE_EMAIL below with the real business inbox before launch. */
+const QUOTE_EMAIL = 'youremail@heirloomoutdoorservices.com';
+
+const quoteForm = document.getElementById('quoteForm');
+if (quoteForm) {
+  quoteForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    const f = e.target;
+    const name = f.name.value.trim();
+    const phone = f.phone.value.trim();
+    const email = f.email.value.trim();
+    const service = f.service.value;
+    const address = f.address.value.trim();
+    const contactMethod = f.contactMethod.value;
+    const details = f.details.value.trim();
+
+    const subject = `Free Estimate Request — ${name} (${service})`;
+    const body =
+`New estimate request from the website:
+
+Name: ${name}
+Phone: ${phone}
+Email: ${email || 'Not provided'}
+Property Address: ${address}
+Service: ${service}
+Preferred Contact: ${contactMethod}
+
+Project Details:
+${details || 'None provided'}`;
+
+    window.location.href = `mailto:${QUOTE_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
+    f.style.display = 'none';
+    document.getElementById('formSuccess').classList.add('show');
+  });
 }
 </script>
 
