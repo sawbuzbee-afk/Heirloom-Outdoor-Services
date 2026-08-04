@@ -1,0 +1,1015 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Heirloom Outdoor Services | Landscaping in Conroe, TX</title>
+<meta name="description" content="Family-owned landscaping in Conroe, The Woodlands &amp; Spring, TX for over 20 years. Lawn care, irrigation, drainage, hardscapes, sod and garden design. 5.0★ rated, 60+ reviews.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --black:#060705;
+    --black-alt:#0b0d0a;
+    --surface: rgba(255,255,255,0.035);
+    --surface-strong: rgba(255,255,255,0.06);
+    --border: rgba(255,255,255,0.09);
+    --border-strong: rgba(255,255,255,0.16);
+    --text:#f4f3ee;
+    --text-dim:#9a9a92;
+    --text-dimmer:#68685f;
+    --green:#7cb342;
+    --green-soft:#a8d878;
+    --green-glow: rgba(124,179,66,0.45);
+    --gold:#d9b25e;
+    --gold-dim: rgba(217,178,94,0.6);
+    --serif: 'Fraunces', serif;
+    --sans: 'Inter', sans-serif;
+    --ease: cubic-bezier(.16,.84,.44,1);
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--black);
+    color:var(--text);
+    font-family:var(--sans);
+    overflow-x:hidden;
+    position:relative;
+    -webkit-font-smoothing:antialiased;
+  }
+  ::selection{background:var(--green); color:#04160c;}
+
+  a{color:inherit; text-decoration:none;}
+  ul{list-style:none;}
+  img{max-width:100%; display:block;}
+  section{position:relative; z-index:2;}
+
+  .wrap{
+    max-width:1280px;
+    margin:0 auto;
+    padding:0 clamp(20px,5vw,64px);
+  }
+
+  /* ---------- background layers ---------- */
+  #particles{
+    position:fixed; inset:0; width:100%; height:100%;
+    z-index:0; pointer-events:none;
+  }
+  .grain{
+    position:fixed; inset:0; z-index:1; pointer-events:none; opacity:.05; mix-blend-mode:overlay;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+  .cursor-glow{
+    position:fixed; top:0; left:0; width:420px; height:420px;
+    border-radius:50%;
+    background:radial-gradient(circle, var(--green-glow) 0%, transparent 70%);
+    transform:translate(-50%,-50%);
+    pointer-events:none; z-index:1; mix-blend-mode:screen;
+    opacity:0; transition:opacity .4s ease;
+    filter:blur(10px);
+  }
+
+  /* ---------- nav ---------- */
+  header{
+    position:fixed; top:0; left:0; right:0; z-index:100;
+    padding:22px 0;
+    transition:all .45s var(--ease);
+    border-bottom:1px solid transparent;
+  }
+  header.scrolled{
+    padding:14px 0;
+    background:rgba(6,7,5,0.78);
+    backdrop-filter:blur(16px) saturate(140%);
+    -webkit-backdrop-filter:blur(16px) saturate(140%);
+    border-bottom:1px solid var(--border);
+  }
+  nav{display:flex; align-items:center; justify-content:space-between;}
+  .logo{display:flex; align-items:center; gap:10px;}
+  .logo-mark-img{
+    width:34px; height:34px; flex-shrink:0; border-radius:50%; object-fit:cover;
+    box-shadow:0 0 0 1px rgba(255,255,255,.14), 0 2px 10px rgba(0,0,0,.4);
+  }
+  .logo-text{display:flex; flex-direction:column; line-height:1;}
+  .logo-text .primary{
+    font-family:var(--serif); font-size:19px; letter-spacing:.06em; font-weight:600; color:var(--text);
+  }
+  .logo-text .secondary{
+    font-size:9.5px; letter-spacing:.32em; color:var(--gold); text-transform:uppercase; margin-top:5px; font-weight:600;
+  }
+  .nav-links{display:flex; align-items:center; gap:38px;}
+  .nav-links a{
+    font-size:13.5px; letter-spacing:.03em; color:var(--text-dim);
+    transition:color .25s ease; position:relative; padding:4px 0;
+  }
+  .nav-links a::after{
+    content:''; position:absolute; left:0; bottom:0; width:0; height:1px;
+    background:var(--green); transition:width .3s var(--ease);
+  }
+  .nav-links a:hover{color:var(--text);}
+  .nav-links a:hover::after{width:100%;}
+  .nav-cta{display:flex; align-items:center; gap:22px;}
+  .btn{
+    display:inline-flex; align-items:center; justify-content:center; gap:8px;
+    font-family:var(--sans); font-size:13px; font-weight:600; letter-spacing:.03em;
+    padding:13px 26px; border-radius:100px; cursor:pointer; border:1px solid transparent;
+    transition:transform .35s var(--ease), box-shadow .35s var(--ease), background .35s var(--ease), border-color .35s ease;
+    white-space:nowrap;
+  }
+  .btn-primary{
+    background:linear-gradient(135deg, var(--gold) 0%, #b8863a 100%);
+    color:#1c1300;
+    box-shadow:0 0 0 0 rgba(217,178,94,0);
+  }
+  .btn-primary:hover{
+    transform:translateY(-2px);
+    box-shadow:0 8px 30px -6px rgba(217,178,94,.5), 0 0 0 1px rgba(217,178,94,.4);
+  }
+  .btn-ghost{
+    background:transparent; border-color:var(--border-strong); color:var(--text);
+  }
+  .btn-ghost:hover{ border-color:var(--green); color:var(--green-soft); background:rgba(124,179,66,0.08); }
+  .btn-small{padding:10px 20px; font-size:12.5px;}
+  .nav-toggle{display:none; flex-direction:column; gap:5px; cursor:pointer; z-index:110;}
+  .nav-toggle span{width:24px; height:1.5px; background:var(--text); transition:all .3s ease;}
+
+  /* ---------- hero ---------- */
+  .hero{
+    min-height:100vh;
+    display:flex; align-items:center;
+    padding-top:140px; padding-bottom:80px;
+    position:relative;
+    overflow:hidden;
+  }
+  .hero-video{
+    position:absolute; inset:0; width:100%; height:100%;
+    object-fit:cover; z-index:-2;
+  }
+  .hero-overlay{
+    position:absolute; inset:0; z-index:-1;
+    background:
+      linear-gradient(180deg, rgba(6,7,5,.62) 0%, rgba(6,7,5,.28) 22%, rgba(6,7,5,.4) 60%, rgba(6,7,5,.72) 100%),
+      radial-gradient(ellipse 70% 55% at 50% 46%, rgba(6,7,5,.55) 0%, rgba(6,7,5,.15) 65%, transparent 100%);
+  }
+  .hero-inner{width:100%; text-align:center; display:flex; flex-direction:column; align-items:center;}
+
+  .hero-lockup{display:flex; flex-direction:column; align-items:center; margin-bottom:26px; animation:fadeUp 1s var(--ease) both;}
+  .hero-logo-icon{
+    width:64px; height:64px; border-radius:50%; object-fit:cover; margin-bottom:12px;
+    box-shadow:0 0 0 1px rgba(255,255,255,.18);
+    filter:drop-shadow(0 0 20px rgba(124,179,66,.5));
+  }
+  .hero-wordmark{
+    font-family:var(--sans); font-weight:800; font-size:clamp(1.2rem,2.6vw,1.7rem);
+    letter-spacing:.13em; text-transform:uppercase; color:var(--text);
+    text-shadow:0 4px 24px rgba(0,0,0,.5);
+  }
+  .hero-subwordmark{
+    margin-top:6px; font-size:10.5px; letter-spacing:.38em; text-transform:uppercase; color:var(--gold); font-weight:600;
+  }
+
+  h1{
+    font-family:var(--serif); font-weight:500;
+    font-size:clamp(2.4rem, 5.6vw, 4.8rem);
+    line-height:1.08; letter-spacing:-.01em;
+    max-width:17ch;
+    text-shadow:0 6px 30px rgba(0,0,0,.4);
+    animation:fadeUp 1s .1s var(--ease) both;
+  }
+  h1 em{
+    font-style:italic; font-weight:400;
+    background:linear-gradient(120deg, #f0d38a, var(--gold) 60%, #b8863a);
+    -webkit-background-clip:text; background-clip:text; color:transparent;
+  }
+  .hero p.sub{
+    margin-top:26px; max-width:56ch; font-size:clamp(1rem,1.6vw,1.15rem);
+    color:#e4e3dc; line-height:1.7; font-weight:300;
+    text-shadow:0 2px 14px rgba(0,0,0,.4);
+    animation:fadeUp 1s .2s var(--ease) both;
+  }
+  .hero-ctas{
+    margin-top:42px; display:flex; gap:16px; flex-wrap:wrap; justify-content:center;
+    animation:fadeUp 1s .3s var(--ease) both;
+  }
+  .hero-note{
+    margin-top:26px; font-size:12.5px; color:#d4d3c9; letter-spacing:.04em;
+    text-shadow:0 2px 10px rgba(0,0,0,.5);
+    animation:fadeUp 1s .35s var(--ease) both;
+  }
+  @keyframes fadeUp{from{opacity:0; transform:translateY(22px);} to{opacity:1; transform:translateY(0);}}
+
+  .scroll-cue{
+    position:absolute; bottom:36px; left:50%; transform:translateX(-50%);
+    display:flex; flex-direction:column; align-items:center; gap:10px;
+    color:#d4d3c9; font-size:10.5px; letter-spacing:.25em; text-transform:uppercase;
+    opacity:.75; z-index:1;
+  }
+  .scroll-cue .line{width:1px; height:34px; background:linear-gradient(var(--gold), transparent); animation:scrollline 2s ease-in-out infinite;}
+  @keyframes scrollline{0%{transform:scaleY(0); transform-origin:top;} 50%{transform:scaleY(1); transform-origin:top;} 51%{transform-origin:bottom;} 100%{transform:scaleY(0); transform-origin:bottom;}}
+
+  /* ---------- stats ---------- */
+  .stats{
+    border-top:1px solid var(--border); border-bottom:1px solid var(--border);
+    padding:52px 0;
+  }
+  .stats-grid{
+    display:grid; grid-template-columns:repeat(4,1fr); gap:20px; text-align:center;
+  }
+  .stat .num{
+    font-family:var(--serif); font-size:clamp(2rem,3.4vw,2.9rem); font-weight:500;
+    background:linear-gradient(180deg, var(--text), var(--text-dim));
+    -webkit-background-clip:text; background-clip:text; color:transparent;
+  }
+  .stat .label{margin-top:8px; font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:var(--text-dimmer);}
+
+  /* ---------- section heads ---------- */
+  .section-pad{padding:130px 0;}
+  .section-head{max-width:640px; margin-bottom:70px;}
+  .section-head.center{margin-left:auto; margin-right:auto; text-align:center;}
+  .tag{
+    display:inline-block; font-size:12px; letter-spacing:.24em; text-transform:uppercase;
+    color:var(--green-soft); margin-bottom:18px; font-weight:600;
+  }
+  .tag::before{content:'— '; color:var(--gold);}
+  .section-head h2{
+    font-family:var(--serif); font-weight:500; font-size:clamp(2rem,3.6vw,3.2rem); line-height:1.1;
+  }
+  .section-head p{margin-top:18px; color:var(--text-dim); font-size:16px; line-height:1.75; font-weight:300;}
+
+  /* ---------- services ---------- */
+  .services-grid{
+    display:grid; grid-template-columns:repeat(3,1fr); gap:1px;
+    background:var(--border); border:1px solid var(--border); border-radius:22px; overflow:hidden;
+  }
+  .service-card{
+    background:var(--black-alt); padding:38px 32px; position:relative; overflow:hidden;
+    transition:background .4s ease;
+  }
+  .service-card::before{
+    content:''; position:absolute; inset:0; opacity:0; transition:opacity .4s ease;
+    background:radial-gradient(320px circle at var(--mx,50%) var(--my,50%), rgba(124,179,66,0.16), transparent 70%);
+    pointer-events:none;
+  }
+  .service-card:hover::before{opacity:1;}
+  .service-card:hover{background:#0e110d;}
+  .s-icon{
+    width:44px; height:44px; border-radius:12px; display:flex; align-items:center; justify-content:center;
+    background:var(--surface); border:1px solid var(--border); margin-bottom:22px; color:var(--green-soft);
+    position:relative; z-index:1;
+  }
+  .s-icon svg{width:21px; height:21px;}
+  .service-card h3{font-family:var(--serif); font-size:20px; font-weight:500; margin-bottom:12px; position:relative; z-index:1;}
+  .service-card p.desc{color:var(--text-dim); font-size:14.5px; line-height:1.7; margin-bottom:18px; font-weight:300; position:relative; z-index:1;}
+  .addons{position:relative; z-index:1; margin-bottom:22px;}
+  .addons li{font-size:12.5px; color:var(--text-dimmer); padding-left:16px; position:relative; margin-bottom:6px;}
+  .addons li::before{content:'+'; position:absolute; left:0; color:var(--green);}
+  .s-link{
+    font-size:12.5px; font-weight:600; letter-spacing:.03em; color:var(--text);
+    display:inline-flex; align-items:center; gap:6px; position:relative; z-index:1;
+    border-bottom:1px solid var(--border-strong); padding-bottom:3px; transition:all .3s ease;
+  }
+  .service-card:hover .s-link{color:var(--green-soft); border-color:var(--green);}
+
+  /* ---------- process (split-screen scroll story) ---------- */
+  .process-split-inner{
+    display:grid; grid-template-columns:1fr 1.1fr; gap:60px;
+  }
+  .process-col-left{display:flex; flex-direction:column;}
+  .chapter{
+    min-height:82vh; display:flex; flex-direction:column; justify-content:center;
+    padding:36px 0; border-top:1px solid var(--border); max-width:52ch;
+  }
+  .chapter:last-child{border-bottom:1px solid var(--border);}
+  .chapter-num{
+    font-family:var(--serif); font-size:14px; color:var(--gold); letter-spacing:.05em; margin-bottom:14px;
+    opacity:.55; transition:opacity .4s ease, color .4s ease;
+  }
+  .chapter.is-active .chapter-num{opacity:1; color:var(--green-soft);}
+  .chapter h3{
+    font-family:var(--serif); font-size:clamp(22px,2.6vw,30px); font-weight:500; margin-bottom:14px;
+    color:var(--text-dimmer); transition:color .4s ease;
+  }
+  .chapter.is-active h3{color:var(--text);}
+  .chapter p{
+    color:var(--text-dimmer); font-size:15px; line-height:1.75; font-weight:300; transition:color .4s ease;
+  }
+  .chapter.is-active p{color:var(--text-dim);}
+  .chapter-mobile-img{display:none;}
+
+  /* the sticky element IS the grid item — default (stretch) align-items lets this
+     column's grid cell stretch to match the tall left column, which gives position:sticky
+     the scroll room it needs. Adding align-items:start here breaks the pin. */
+  .process-col-right{
+    position:sticky; top:110px; height:74vh;
+    border-radius:22px; overflow:hidden;
+    border:1px solid var(--border-strong); box-shadow:0 40px 80px -30px rgba(0,0,0,.7);
+    background:var(--black-alt);
+  }
+  .process-img{
+    position:absolute; inset:0; width:100%; height:100%; object-fit:cover;
+    opacity:0; transform:scale(1.05);
+    transition:opacity .8s var(--ease), transform 1.3s var(--ease);
+  }
+  .process-img.active{opacity:1; transform:scale(1);}
+  .process-col-right::after{
+    content:''; position:absolute; inset:0; pointer-events:none;
+    background:linear-gradient(180deg, transparent 55%, rgba(0,0,0,.6));
+  }
+  .process-counter{
+    position:absolute; left:16px; bottom:16px; z-index:2;
+    display:flex; align-items:center; gap:4px;
+    font-family:var(--serif); font-size:12px; color:var(--text-dim); letter-spacing:.06em;
+    background:rgba(6,7,5,.55); backdrop-filter:blur(6px); -webkit-backdrop-filter:blur(6px);
+    padding:7px 14px; border-radius:99px; border:1px solid var(--border);
+  }
+  .process-counter .current{color:var(--gold); font-weight:600; font-size:13px;}
+
+  /* ---------- gallery ---------- */
+  .gallery-grid{
+    display:grid; grid-template-columns:repeat(4, 1fr); grid-auto-rows:220px; gap:14px;
+  }
+  .g-item{
+    position:relative; border-radius:16px; overflow:hidden; border:1px solid var(--border);
+    background:linear-gradient(160deg, #10160f, #0a0c08 60%, #0d1a12);
+  }
+  .g-item.tall{grid-row:span 2;}
+  .g-item.wide{grid-column:span 2;}
+  .g-item img{width:100%; height:100%; object-fit:cover; position:absolute; inset:0; transition:transform .7s var(--ease);}
+  .g-item:hover img{transform:scale(1.06);}
+  .g-item::after{
+    content:''; position:absolute; inset:0; background:linear-gradient(180deg, transparent 50%, rgba(0,0,0,.55));
+    pointer-events:none;
+  }
+  .g-caption{
+    position:absolute; bottom:14px; left:16px; z-index:2; font-size:12px; letter-spacing:.06em; color:var(--text);
+    font-weight:500; text-shadow:0 2px 8px rgba(0,0,0,.6);
+  }
+
+  /* ---------- testimonials (auto-scrolling marquee) ---------- */
+  .marquee-wrap{
+    overflow:hidden; position:relative; margin:0 calc(clamp(20px,5vw,64px) * -1);
+    padding:0 clamp(20px,5vw,64px);
+    -webkit-mask-image:linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+    mask-image:linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+  }
+  .marquee-track{
+    display:flex; gap:24px; width:max-content;
+    animation:marqueeScroll 85s linear infinite;
+  }
+  .marquee-wrap:hover .marquee-track{animation-play-state:paused;}
+  @keyframes marqueeScroll{from{transform:translateX(0);} to{transform:translateX(-50%);}}
+  @media (prefers-reduced-motion:reduce){ .marquee-track{animation:none;} }
+
+  .testi-card{
+    background:var(--surface); border:1px solid var(--border); border-radius:18px; padding:34px;
+    display:flex; flex-direction:column; gap:20px; transition:border-color .3s ease, transform .3s ease;
+    flex:0 0 340px; width:340px;
+  }
+  .testi-card:hover{border-color:var(--border-strong); transform:translateY(-4px);}
+  .stars{display:flex; gap:4px; color:var(--gold); font-size:14px; letter-spacing:2px;}
+  .testi-card p{color:var(--text-dim); font-size:14.5px; line-height:1.75; font-weight:300;}
+  .testi-who{display:flex; align-items:center; gap:12px; margin-top:auto;}
+  .testi-avatar{
+    width:38px; height:38px; border-radius:50%; background:linear-gradient(135deg,var(--green),#3f5c1a);
+    display:flex; align-items:center; justify-content:center; font-family:var(--serif); font-size:14px; color:#04160c; font-weight:600;
+  }
+  .testi-who .name{font-size:13.5px; font-weight:600;}
+  .testi-who .loc{font-size:11.5px; color:var(--text-dimmer);}
+
+  /* ---------- CTA band ---------- */
+  .cta-band{
+    position:relative; border-radius:28px; overflow:hidden;
+    padding:90px 40px; text-align:center;
+    border:1px solid var(--border-strong);
+    background:radial-gradient(60% 100% at 50% 0%, rgba(124,179,66,0.12), transparent 70%), var(--black-alt);
+  }
+  .cta-band h2{
+    font-family:var(--serif); font-weight:500; font-size:clamp(2rem,4vw,3.4rem); max-width:16ch; margin:0 auto 20px;
+  }
+  .cta-band p{color:var(--text-dim); max-width:48ch; margin:0 auto 36px; font-weight:300; line-height:1.7;}
+  .cta-actions{display:flex; gap:16px; justify-content:center; flex-wrap:wrap;}
+  .cta-phone{margin-top:26px; font-size:13px; color:var(--text-dimmer); letter-spacing:.04em;}
+  .cta-phone a{color:var(--green-soft); font-weight:600;}
+
+  /* ---------- footer ---------- */
+  footer{padding:80px 0 34px; border-top:1px solid var(--border); margin-top:60px;}
+  .footer-grid{
+    display:grid; grid-template-columns:1.6fr 1fr 1fr 1.2fr; gap:50px; padding-bottom:60px;
+  }
+  .footer-brand p{color:var(--text-dim); font-size:13.5px; line-height:1.7; margin-top:18px; max-width:34ch; font-weight:300;}
+  .footer-col h4{font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--text-dimmer); margin-bottom:18px;}
+  .footer-col li{margin-bottom:11px;}
+  .footer-col a{font-size:13.5px; color:var(--text-dim); transition:color .25s ease;}
+  .footer-col a:hover{color:var(--green-soft);}
+  .footer-bottom{
+    display:flex; justify-content:space-between; align-items:center; padding-top:28px; border-top:1px solid var(--border);
+    font-size:12px; color:var(--text-dimmer); flex-wrap:wrap; gap:12px;
+  }
+  .social-row{display:flex; gap:14px;}
+  .social-row a{
+    width:34px; height:34px; border:1px solid var(--border); border-radius:50%; display:flex; align-items:center; justify-content:center;
+    transition:all .3s ease;
+  }
+  .social-row a:hover{border-color:var(--green); color:var(--green-soft); transform:translateY(-2px);}
+  .social-row svg{width:14px; height:14px;}
+
+  /* ---------- reveal utility ---------- */
+  .reveal{opacity:0; transform:translateY(28px); transition:opacity .8s var(--ease), transform .8s var(--ease);}
+  .reveal.in-view{opacity:1; transform:translateY(0);}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:1024px){
+    .services-grid{grid-template-columns:repeat(2,1fr);}
+    .stats-grid{grid-template-columns:repeat(2,1fr); row-gap:34px;}
+    .footer-grid{grid-template-columns:1fr 1fr; row-gap:40px;}
+    .gallery-grid{grid-template-columns:repeat(2,1fr);}
+    .g-item.wide{grid-column:span 1;}
+
+    .process-split-inner{grid-template-columns:1fr; gap:0;}
+    .process-col-right{display:none;}
+    .chapter{min-height:0; max-width:none; padding:32px 0;}
+    .chapter-mobile-img{
+      display:block; width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:16px;
+      border:1px solid var(--border); margin-bottom:22px;
+    }
+  }
+  @media (max-width:760px){
+    .nav-links{
+      position:fixed; inset:0 0 0 30%; background:rgba(6,7,5,0.98); backdrop-filter:blur(20px);
+      flex-direction:column; justify-content:center; align-items:flex-start; gap:26px; padding:40px;
+      transform:translateX(100%); transition:transform .45s var(--ease); border-left:1px solid var(--border);
+    }
+    .nav-links.open{transform:translateX(0);}
+    .nav-links a{font-size:18px;}
+    .nav-cta .btn-ghost{display:none;}
+    .nav-toggle{display:flex;}
+    .services-grid{grid-template-columns:1fr;}
+    .process-item{grid-template-columns:50px 1fr;}
+    .cursor-glow{display:none;}
+    .section-pad{padding:90px 0;}
+    .hero-logo-icon{width:52px; height:52px;}
+  }
+</style>
+</head>
+<body>
+
+<canvas id="particles"></canvas>
+<div class="grain"></div>
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<header id="siteHeader">
+  <div class="wrap">
+    <nav>
+      <a href="#top" class="logo">
+        <img src="images/icon-mark.png" alt="Heirloom Outdoor Services logo" class="logo-mark-img">
+        <span class="logo-text">
+          <span class="primary">Heirloom</span>
+          <span class="secondary">Outdoor Services</span>
+        </span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="tel:+19362036044" class="btn btn-ghost btn-small">(936) 203-6044</a>
+        <a href="quote.html" class="btn btn-primary btn-small">Free Estimate</a>
+        <div class="nav-toggle" id="navToggle"><span></span><span></span><span></span></div>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <video class="hero-video" autoplay muted loop playsinline preload="auto" poster="images/travertine-pool-patio-backyard.jpg">
+    <source src="images/hero.mp4" type="video/mp4">
+  </video>
+  <div class="hero-overlay"></div>
+
+  <div class="wrap hero-inner">
+    <div class="hero-lockup">
+      <img src="images/icon-mark.png" alt="Heirloom Outdoor Services" class="hero-logo-icon">
+      <div class="hero-wordmark">Heirloom</div>
+      <div class="hero-subwordmark">Outdoor Services</div>
+    </div>
+    <h1>Landscaping Conroe<br><em>homeowners trust.</em></h1>
+    <p class="sub">Lawn care, irrigation, drainage, hardscapes and full landscape design — for homeowners in Conroe, The Woodlands, Spring and the surrounding communities. Family-owned and trusted for over 20 years.</p>
+    <div class="hero-ctas">
+      <a href="quote.html" class="btn btn-primary">Request a Free Estimate</a>
+      <a href="#gallery" class="btn btn-ghost">View Our Work</a>
+    </div>
+    <div class="hero-note">★★★★★ 5.0 Rating &nbsp;·&nbsp; 60+ Google Reviews &nbsp;·&nbsp; Family-Owned 20+ Years &nbsp;·&nbsp; Licensed &amp; Insured</div>
+  </div>
+
+  <div class="scroll-cue"><span>Scroll</span><span class="line"></span></div>
+</section>
+
+<section class="stats">
+  <div class="wrap stats-grid">
+    <div class="stat reveal">
+      <div class="num" data-count="20" data-suffix="+">0</div>
+      <div class="label">Years Serving Local Homeowners</div>
+    </div>
+    <div class="stat reveal">
+      <div class="num" data-count="60" data-suffix="+">0</div>
+      <div class="label">5-Star Google Reviews</div>
+    </div>
+    <div class="stat reveal">
+      <div class="num" data-count="5" data-suffix=".0★">0</div>
+      <div class="label">Average Rating</div>
+    </div>
+    <div class="stat reveal">
+      <div class="num" data-count="100" data-suffix="%">0</div>
+      <div class="label">Licensed &amp; Insured</div>
+    </div>
+  </div>
+</section>
+
+<section class="section-pad" id="services">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="tag">What We Do</span>
+      <h2>Services built on 20 years of local trust</h2>
+      <p>From weekly lawn care to full property builds, every job is handled by the same family crew our neighbors have relied on for two decades.</p>
+    </div>
+
+    <div class="services-grid">
+
+      <div class="service-card reveal">
+        <div class="s-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 20h16"/><path d="M6 20V10l6-6 6 6v10"/></svg></div>
+        <h3>Lawn Care &amp; Maintenance</h3>
+        <p class="desc">Weekly, bi-weekly or monthly mowing and edging programs that keep your yard looking sharp year-round.</p>
+        <ul class="addons"><li>Weekly / bi-weekly / monthly plans</li><li>Fertilization &amp; weed control</li><li>Priority scheduling for repairs</li></ul>
+        <a href="quote.html" class="s-link">Get a Quote →</a>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="s-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/></svg></div>
+        <h3>Irrigation Systems</h3>
+        <p class="desc">New sprinkler installations, zone repairs and smart controllers so every corner of your yard gets watered properly.</p>
+        <ul class="addons"><li>New system installation</li><li>Sprinkler head &amp; zone repair</li><li>Wi-Fi / smart controllers</li></ul>
+        <a href="quote.html" class="s-link">Get a Quote →</a>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="s-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3 4 9v12h16V9l-8-6z"/><path d="M9 21v-7h6v7"/></svg></div>
+        <h3>Sod &amp; Turf Installation</h3>
+        <p class="desc">Full yard re-sod with proper grading and soil prep for a lawn that establishes fast and stays healthy.</p>
+        <ul class="addons"><li>Full yard re-sod</li><li>Laser grading &amp; soil prep</li><li>Post-install establishment care</li></ul>
+        <a href="quote.html" class="s-link">Get a Quote →</a>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="s-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 12h6l2-4 4 8 2-4h4"/></svg></div>
+        <h3>Yard Drainage &amp; French Drains</h3>
+        <p class="desc">Standing water and soggy beds fixed at the source — grading corrections, French drains and downspout tie-ins.</p>
+        <ul class="addons"><li>French drain installation</li><li>Grading &amp; re-sloping</li><li>Standing water solutions</li></ul>
+        <a href="quote.html" class="s-link">Get a Quote →</a>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="s-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 21h18"/><path d="M5 21V9l7-5 7 5v12"/><path d="M9 21v-6h6v6"/></svg></div>
+        <h3>Stone &amp; Paver Hardscaping</h3>
+        <p class="desc">Flagstone patios, paver walkways and river rock beds built to handle years of daily use.</p>
+        <ul class="addons"><li>Paver &amp; flagstone patios</li><li>Walkways &amp; paths</li><li>River rock drainage beds</li></ul>
+        <a href="quote.html" class="s-link">Get a Quote →</a>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="s-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="10" width="18" height="10" rx="1"/><path d="M7 10V6a5 5 0 0 1 10 0v4"/></svg></div>
+        <h3>Retaining Walls</h3>
+        <p class="desc">Engineered segmental and natural stone walls that solve grading problems and become a design feature.</p>
+        <ul class="addons"><li>Segmental block walls</li><li>Natural stone walls</li><li>Terraced planting beds</li></ul>
+        <a href="quote.html" class="s-link">Get a Quote →</a>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="s-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 13a8 8 0 0 1 16 0"/><path d="M4 13h16v7H4z"/><path d="M9 13v-2M15 13v-2"/></svg></div>
+        <h3>Garden Design &amp; Planting Beds</h3>
+        <p class="desc">Custom-shaped beds, fresh mulch and seasonal color that turn a plain yard into a finished landscape.</p>
+        <ul class="addons"><li>Custom bed design &amp; shaping</li><li>Mulch &amp; bed refresh</li><li>Seasonal color rotation</li></ul>
+        <a href="quote.html" class="s-link">Get a Quote →</a>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="s-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22V12"/><path d="M12 12C6 12 4 8 4 5c4 0 8 2 8 7z"/><path d="M12 12c6 0 8-4 8-7-4 0-8 2-8 7z"/></svg></div>
+        <h3>Tree &amp; Shrub Care</h3>
+        <p class="desc">Planting, removal and trimming, with species selections chosen for Texas heat and deer resistance.</p>
+        <ul class="addons"><li>Tree &amp; shrub planting</li><li>Removal &amp; hauling</li><li>Pruning &amp; shaping</li></ul>
+        <a href="quote.html" class="s-link">Get a Quote →</a>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="s-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z"/></svg></div>
+        <h3>Landscape Lighting</h3>
+        <p class="desc">Low-voltage lighting installs and rewires that make your home's architecture and beds pop after dark.</p>
+        <ul class="addons"><li>Low-voltage fixture install</li><li>Rewiring &amp; upgrades</li><li>Path &amp; accent lighting</li></ul>
+        <a href="quote.html" class="s-link">Get a Quote →</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="section-pad" id="process" style="padding-top:0;">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="tag">How It Works</span>
+      <h2>A process built on transparency</h2>
+      <p>No surprise change orders, no vanishing crews. Every project follows the same five stages from first walkthrough to final handoff.</p>
+    </div>
+
+    <div class="process-split-inner">
+      <div class="process-col-left">
+
+        <div class="chapter" data-chapter="0">
+          <img class="chapter-mobile-img" src="images/flagstone-path-shade-garden.jpg" alt="Walking the property during consultation">
+          <div class="chapter-num">01 / 05</div>
+          <h3>Consultation</h3>
+          <p>We walk your property, listen to your vision, and assess soil, drainage and sun exposure on site — no cookie-cutter estimates over the phone.</p>
+        </div>
+
+        <div class="chapter" data-chapter="1">
+          <img class="chapter-mobile-img" src="images/front-yard-planting-bed-island.jpg" alt="Custom landscape design planning">
+          <div class="chapter-num">02 / 05</div>
+          <h3>Design</h3>
+          <p>A custom landscape plan tailored to your land, your budget and how you actually use your outdoor space — not a generic template.</p>
+        </div>
+
+        <div class="chapter" data-chapter="2">
+          <img class="chapter-mobile-img" src="images/curb-appeal-wide-front-lawn.jpg" alt="Proposal and scheduling walkthrough">
+          <div class="chapter-num">03 / 05</div>
+          <h3>Proposal &amp; Scheduling</h3>
+          <p>Transparent, itemized pricing with a locked-in start date — no surprises once the crew arrives at your door.</p>
+        </div>
+
+        <div class="chapter" data-chapter="3">
+          <img class="chapter-mobile-img" src="images/curved-retaining-wall-install.jpg" alt="Crew building a retaining wall">
+          <div class="chapter-num">04 / 05</div>
+          <h3>Build</h3>
+          <p>Our crews execute with precision, backed by daily site walkthroughs and a dedicated project lead from start to finish.</p>
+        </div>
+
+        <div class="chapter" data-chapter="4">
+          <img class="chapter-mobile-img" src="images/travertine-pool-patio-backyard.jpg" alt="Finished premium backyard patio">
+          <div class="chapter-num">05 / 05</div>
+          <h3>Handoff &amp; Care</h3>
+          <p>A final walkthrough, a full care guide, and optional maintenance plans to protect the investment for years to come.</p>
+        </div>
+
+      </div>
+
+      <div class="process-col-right">
+        <img class="process-img active" data-chapter-img="0" src="images/flagstone-path-shade-garden.jpg" alt="Consultation">
+        <img class="process-img" data-chapter-img="1" src="images/front-yard-planting-bed-island.jpg" alt="Design">
+        <img class="process-img" data-chapter-img="2" src="images/curb-appeal-wide-front-lawn.jpg" alt="Proposal and scheduling">
+        <img class="process-img" data-chapter-img="3" src="images/curved-retaining-wall-install.jpg" alt="Build">
+        <img class="process-img" data-chapter-img="4" src="images/travertine-pool-patio-backyard.jpg" alt="Handoff and care">
+        <div class="process-counter"><span class="current" id="processCounterCurrent">01</span>&nbsp;/&nbsp;05</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-pad" id="gallery">
+  <div class="wrap">
+    <div class="section-head center reveal" style="margin-left:auto;margin-right:auto;">
+      <span class="tag">Recent Work</span>
+      <h2>Properties we've transformed</h2>
+      <p>A selection of real projects from around Conroe, The Woodlands and Spring.</p>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="g-item wide tall reveal"><img src="images/travertine-pool-patio-backyard.jpg" alt="Travertine pool patio backyard build"><span class="g-caption">Travertine Pool Patio</span></div>
+      <div class="g-item reveal"><img src="images/front-yard-planting-bed-island.jpg" alt="Front yard custom planting bed island"><span class="g-caption">Custom Planting Bed</span></div>
+      <div class="g-item reveal"><img src="images/river-rock-drainage-bed-backyard.jpg" alt="River rock drainage bed in backyard"><span class="g-caption">River Rock Drainage Bed</span></div>
+      <div class="g-item wide reveal"><img src="images/curved-retaining-wall-install.jpg" alt="Curved segmental retaining wall installation"><span class="g-caption">Retaining Wall Install</span></div>
+      <div class="g-item reveal"><img src="images/flagstone-patio-oak-tree-surround.jpg" alt="Flagstone patio surrounding a mature oak tree"><span class="g-caption">Flagstone Tree Surround</span></div>
+      <div class="g-item reveal"><img src="images/paver-walkway-side-yard.jpg" alt="Brick paver side yard walkway"><span class="g-caption">Paver Walkway</span></div>
+      <div class="g-item wide reveal"><img src="images/new-tree-install-irrigation.jpg" alt="Newly planted tree with irrigation running"><span class="g-caption">New Tree &amp; Irrigation</span></div>
+      <div class="g-item reveal"><img src="images/mediterranean-home-front-lawn.jpg" alt="Mediterranean style home with manicured front lawn"><span class="g-caption">Front Lawn Renovation</span></div>
+      <div class="g-item reveal"><img src="images/mulch-bed-shrub-planting.jpg" alt="Fresh mulch bed with new shrub planting"><span class="g-caption">Mulch &amp; Shrub Planting</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section-pad" id="reviews" style="padding-top:0;">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="tag">Client Reviews</span>
+      <h2>5.0★ from 60+ Google reviews</h2>
+    </div>
+    <div class="marquee-wrap reveal">
+      <div class="marquee-track" id="marqueeTrack">
+
+        <div class="testi-card">
+          <div class="stars">★★★★★</div>
+          <p>"Alex and his crew have done everything from irrigation, paving and river beds to garden beds and decorative retaining walls, plus weekly cuts, pruning and French drains. They know Texas plants inside and out — deer resistant, drought tolerant, all of it."</p>
+          <div class="testi-who"><div class="testi-avatar">M</div><div><div class="name">Mandy Scharffenorth</div><div class="loc">Google Review · Local Guide</div></div></div>
+        </div>
+
+        <div class="testi-card">
+          <div class="stars">★★★★★</div>
+          <p>"I've been a customer of Domingo and Alex since before my kids were born — 2013 or 2014. No matter how much they've grown, they still operate like a smooth, nimble family business. Always versatile, friendly and prompt."</p>
+          <div class="testi-who"><div class="testi-avatar">C</div><div><div class="name">Chris Juede</div><div class="loc">Google Review · Local Guide</div></div></div>
+        </div>
+
+        <div class="testi-card">
+          <div class="stars">★★★★★</div>
+          <p>"We've used Domingo and Alex Villarreal's lawn service for about 15 years now. They are, clearly, the most dependable company you could hire — mulching, landscaping, all of it. Highly recommend them!"</p>
+          <div class="testi-who"><div class="testi-avatar">K</div><div><div class="name">Kathy Barbieri</div><div class="loc">Google Review · Local Guide</div></div></div>
+        </div>
+
+        <div class="testi-card">
+          <div class="stars">★★★★★</div>
+          <p>"Great company. Even though it wasn't a big project, they sent a number of pics in advance to make sure I'd be happy with the work. Price was very reasonable too. I look forward to using them again!"</p>
+          <div class="testi-who"><div class="testi-avatar">C</div><div><div class="name">Collin Moshman</div><div class="loc">Google Review · Local Guide</div></div></div>
+        </div>
+
+        <div class="testi-card">
+          <div class="stars">★★★★★</div>
+          <p>"Alex does great work for our property for three years now — tree removal and install, irrigation installation, seven garden beds with irrigation automation for easy zone watering. Works very hard and is diligent."</p>
+          <div class="testi-who"><div class="testi-avatar">C</div><div><div class="name">Cindy Bliss</div><div class="loc">Google Review</div></div></div>
+        </div>
+
+        <div class="testi-card">
+          <div class="stars">★★★★★</div>
+          <p>"Alex and Domingo have been doing our landscaping for years. Always reliable, easy to work with, and they've helped us completely revamp all our flowerbeds. Would highly recommend them."</p>
+          <div class="testi-who"><div class="testi-avatar">J</div><div><div class="name">James Edwards</div><div class="loc">Google Review</div></div></div>
+        </div>
+
+        <div class="testi-card">
+          <div class="stars">★★★★★</div>
+          <p>"Heirloom Outdoor provides prompt and professional services. Very easy to communicate with. Very happy with the landscape and lawn care they did for our home."</p>
+          <div class="testi-who"><div class="testi-avatar">S</div><div><div class="name">Shan Houte</div><div class="loc">Google Review</div></div></div>
+        </div>
+
+        <div class="testi-card">
+          <div class="stars">★★★★★</div>
+          <p>"Heirloom Outdoor Services did a wonderful job removing an unwanted garden in my backyard and replacing it with new grass. They also removed a tree and replaced our sprinklers. We highly recommend their services!"</p>
+          <div class="testi-who"><div class="testi-avatar">K</div><div><div class="name">Kristen Glinka</div><div class="loc">Google Review</div></div></div>
+        </div>
+
+        <div class="testi-card">
+          <div class="stars">★★★★★</div>
+          <p>"We've used Domingo and Alex for close to 20 years on two different properties. They are nothing but the best! Great at what they do, great demeanors and full of knowledge."</p>
+          <div class="testi-who"><div class="testi-avatar">M</div><div><div class="name">Matt Schneider</div><div class="loc">Google Review</div></div></div>
+        </div>
+
+        <div class="testi-card">
+          <div class="stars">★★★★★</div>
+          <p>"We used Domingo and his crew to redo our sprinklers and grass after we put in our pool. The grass grew in beautifully and we get compliments all the time. Great communication and reasonable pricing."</p>
+          <div class="testi-who"><div class="testi-avatar">N</div><div><div class="name">Natalie Long</div><div class="loc">Google Review · Local Guide</div></div></div>
+        </div>
+
+        <div class="testi-card">
+          <div class="stars">★★★★★</div>
+          <p>"Details matter, and Alex and his crew have proven they care about their customers and pay attention to the details. My house is one of the best kept yards in the neighborhood because of the work they do."</p>
+          <div class="testi-who"><div class="testi-avatar">T</div><div><div class="name">T A</div><div class="loc">Google Review · Local Guide</div></div></div>
+        </div>
+
+        <div class="testi-card">
+          <div class="stars">★★★★★</div>
+          <p>"Alex helped us with multiple projects including hardscaping, mulch, irrigation and new grass. He is professional, easy to reach, responsive and very fair. No reservations recommending him and his team!"</p>
+          <div class="testi-who"><div class="testi-avatar">J</div><div><div class="name">Jeffrey Juneau</div><div class="loc">Google Review</div></div></div>
+        </div>
+
+        <div class="testi-card">
+          <div class="stars">★★★★★</div>
+          <p>"Friendly service and very reasonable prices. Domingo and Alex have done significant irrigation work and installed new sod after a pool installation. I highly recommend this company for their attention to detail."</p>
+          <div class="testi-who"><div class="testi-avatar">D</div><div><div class="name">Doug Dietz</div><div class="loc">Google Review · Local Guide</div></div></div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-pad" id="contact" style="padding-top:0;">
+  <div class="wrap">
+    <div class="cta-band reveal">
+      <h2>Ready to build something that lasts?</h2>
+      <p>Tell us about your property and we'll schedule a free on-site estimate — no pressure, no obligation.</p>
+      <div class="cta-actions">
+        <a href="quote.html" class="btn btn-primary">Request a Free Estimate</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=11756+Magnolia+Bend+Dr+Conroe+TX+77302" target="_blank" rel="noopener" class="btn btn-ghost">Get Directions</a>
+      </div>
+      <div class="cta-phone">Or call us directly at <a href="tel:+19362036044">(936) 203-6044</a></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="logo">
+          <img src="images/icon-mark.png" alt="Heirloom Outdoor Services logo" class="logo-mark-img">
+          <span class="logo-text"><span class="primary">Heirloom</span><span class="secondary">Outdoor Services</span></span>
+        </a>
+        <p>Family-owned landscaping serving Conroe, The Woodlands, Spring and the surrounding communities for over 20 years.</p>
+        <div class="social-row" style="margin-top:22px;">
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M15 3h-2a5 5 0 0 0-5 5v2H6v4h2v7h4v-7h3l1-4h-4V8a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="#" aria-label="Google Reviews"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Lawn Care</a></li>
+          <li><a href="#services">Irrigation</a></li>
+          <li><a href="#services">Hardscaping</a></li>
+          <li><a href="#services">Drainage</a></li>
+          <li><a href="#services">Landscape Lighting</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#process">Our Process</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+19362036044">(936) 203-6044</a></li>
+          <li><a href="https://www.google.com/maps/search/?api=1&query=11756+Magnolia+Bend+Dr+Conroe+TX+77302" target="_blank" rel="noopener">11756 Magnolia Bend Dr<br>Conroe, TX 77302</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Heirloom Outdoor Services. Family-owned &amp; operated.</span>
+      <span>Designed &amp; built with care.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+
+/* ---------- header scroll state ---------- */
+const header = document.getElementById('siteHeader');
+window.addEventListener('scroll', () => {
+  header.classList.toggle('scrolled', window.scrollY > 30);
+}, { passive:true });
+
+/* ---------- mobile nav ---------- */
+const navToggle = document.getElementById('navToggle');
+const navLinks = document.getElementById('navLinks');
+navToggle.addEventListener('click', () => {
+  navLinks.classList.toggle('open');
+});
+navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+
+/* ---------- cursor glow ---------- */
+const glow = document.getElementById('cursorGlow');
+let glowActive = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+if (glowActive) {
+  window.addEventListener('mousemove', e => {
+    glow.style.opacity = '1';
+    glow.style.left = e.clientX + 'px';
+    glow.style.top = e.clientY + 'px';
+  });
+  document.addEventListener('mouseleave', () => glow.style.opacity = '0');
+}
+
+/* ---------- service card spotlight ---------- */
+document.querySelectorAll('.service-card').forEach(card => {
+  card.addEventListener('mousemove', e => {
+    const r = card.getBoundingClientRect();
+    card.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+    card.style.setProperty('--my', (e.clientY - r.top) + 'px');
+  });
+});
+
+/* ---------- scroll reveal ---------- */
+const io = new IntersectionObserver((entries) => {
+  entries.forEach((entry, i) => {
+    if (entry.isIntersecting) {
+      setTimeout(() => entry.target.classList.add('in-view'), (entry.target.dataset.i || 0) * 70);
+      io.unobserve(entry.target);
+    }
+  });
+}, { threshold:0.15 });
+
+document.querySelectorAll('.reveal').forEach((el, i) => {
+  el.dataset.i = i % 6;
+  io.observe(el);
+});
+
+/* ---------- animated counters ---------- */
+const counters = document.querySelectorAll('.stat .num');
+const countIO = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (!entry.isIntersecting) return;
+    const el = entry.target;
+    const target = parseFloat(el.dataset.count);
+    const suffix = el.dataset.suffix || '';
+    const isFloat = target % 1 !== 0;
+    let cur = 0;
+    const dur = 1400;
+    const start = performance.now();
+    function tick(now){
+      const p = Math.min((now - start) / dur, 1);
+      const eased = 1 - Math.pow(1 - p, 3);
+      cur = target * eased;
+      el.textContent = (isFloat ? cur.toFixed(1) : Math.round(cur)) + suffix;
+      if (p < 1) requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+    countIO.unobserve(el);
+  });
+}, { threshold:0.6 });
+counters.forEach(c => countIO.observe(c));
+
+/* ---------- particle field (fireflies) ---------- */
+const canvas = document.getElementById('particles');
+const ctx = canvas.getContext('2d');
+let w, h, particles;
+const PARTICLE_COUNT = window.innerWidth < 760 ? 40 : 90;
+
+function resize(){
+  w = canvas.width = window.innerWidth;
+  h = canvas.height = window.innerHeight;
+}
+function initParticles(){
+  particles = Array.from({length: PARTICLE_COUNT}, () => ({
+    x: Math.random() * w,
+    y: Math.random() * h,
+    r: Math.random() * 1.6 + 0.4,
+    vy: -(Math.random() * 0.25 + 0.05),
+    vx: (Math.random() - 0.5) * 0.15,
+    alpha: Math.random() * 0.6 + 0.15,
+    twinkle: Math.random() * 0.02 + 0.005,
+    hue: Math.random() > 0.82 ? 'gold' : 'green'
+  }));
+}
+function draw(){
+  ctx.clearRect(0,0,w,h);
+  particles.forEach(p => {
+    p.y += p.vy;
+    p.x += p.vx;
+    p.alpha += p.twinkle;
+    if (p.alpha > 0.75 || p.alpha < 0.1) p.twinkle *= -1;
+    if (p.y < -10) { p.y = h + 10; p.x = Math.random() * w; }
+    if (p.x < -10) p.x = w + 10;
+    if (p.x > w + 10) p.x = -10;
+    ctx.beginPath();
+    ctx.arc(p.x, p.y, p.r, 0, Math.PI*2);
+    ctx.fillStyle = p.hue === 'gold'
+      ? `rgba(217,178,94,${p.alpha})`
+      : `rgba(124,179,66,${p.alpha})`;
+    ctx.shadowBlur = 6;
+    ctx.shadowColor = p.hue === 'gold' ? 'rgba(217,178,94,0.6)' : 'rgba(124,179,66,0.6)';
+    ctx.fill();
+  });
+  requestAnimationFrame(draw);
+}
+resize();
+initParticles();
+draw();
+window.addEventListener('resize', () => { resize(); initParticles(); });
+
+/* ---------- reviews marquee: duplicate cards once for a seamless loop ---------- */
+const marqueeTrack = document.getElementById('marqueeTrack');
+if (marqueeTrack) marqueeTrack.insertAdjacentHTML('beforeend', marqueeTrack.innerHTML);
+
+/* ---------- process split-screen scroll story ---------- */
+if (window.gsap && window.ScrollTrigger) {
+  gsap.registerPlugin(ScrollTrigger);
+
+  const chapters = gsap.utils.toArray('.chapter');
+  const processImages = document.querySelectorAll('.process-img');
+  const counterEl = document.getElementById('processCounterCurrent');
+
+  function setActiveChapter(i){
+    chapters.forEach((ch, idx) => ch.classList.toggle('is-active', idx === i));
+    processImages.forEach((img, idx) => img.classList.toggle('active', idx === i));
+    if (counterEl) counterEl.textContent = String(i + 1).padStart(2, '0');
+  }
+
+  chapters.forEach((chapter, i) => {
+    ScrollTrigger.create({
+      trigger: chapter,
+      start: 'top 55%',
+      end: 'bottom 55%',
+      onEnter: () => setActiveChapter(i),
+      onEnterBack: () => setActiveChapter(i)
+    });
+  });
+
+  setActiveChapter(0);
+}
+</script>
+
+</body>
+</html>
